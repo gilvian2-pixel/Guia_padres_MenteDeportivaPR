@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Guía para Padres — Mente Deportiva PR</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── PROTECCIÓN DE CONTENIDO ── */
+::selection { background: transparent; }
+::-moz-selection { background: transparent; }
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+/* Permitir selección solo en textareas del ejercicio */
+textarea, input { -webkit-user-select: text !important; user-select: text !important; }
+img { -webkit-user-drag: none; user-drag: none; pointer-events: none; }
+@media print {
+  body * { display: none !important; }
+  body::after {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: sans-serif;
+    font-size: 1.5rem;
+    color: #374151;
+    content: "Esta guía es de uso personal y no puede reproducirse. mentedeportivapr";
+  }
+}
+:root {
+  --green: #22C55E;
+  --green-dark: #15803D;
+  --green-deep: #0F4C25;
+  --green-light: #DCFCE7;
+  --green-pale: #F0FDF4;
+  --gray-900: #111827;
+  --gray-700: #374151;
+  --gray-500: #6B7280;
+  --gray-300: #D1D5DB;
+  --gray-100: #F3F4F6;
+  --amber: #FACC15;
+  --red-soft: #FEE2E2;
+  --red-text: #991B1B;
+  --white: #fff;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #FAFAF8;
+  color: var(--gray-700);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: var(--green-deep);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 56px;
+  z-index: 100;
+  gap: 1rem;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.nav-brand span { color: var(--green); }
+.progress-bar {
+  flex: 1;
+  height: 4px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 99px;
+  overflow: hidden;
+  max-width: 300px;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--green);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+  width: 0%;
+}
+.chapter-counter {
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  white-space: nowrap;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  left: 0; top: 56px; bottom: 0;
+  width: 240px;
+  background: white;
+  border-right: 1px solid var(--gray-300);
+  overflow-y: auto;
+  padding: 1.5rem 0;
+  z-index: 50;
+}
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 1.25rem;
+  font-size: 13px;
+  color: var(--gray-500);
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+.sidebar-item:hover { background: var(--green-pale); color: var(--green-dark); }
+.sidebar-item.active { color: var(--green-dark); border-left-color: var(--green); font-weight: 600; background: var(--green-pale); }
+.sidebar-dot {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--gray-100);
+  border: 2px solid var(--gray-300);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--gray-500);
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+.sidebar-item.active .sidebar-dot {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+.sidebar-item.done .sidebar-dot {
+  background: var(--green-light);
+  border-color: var(--green);
+  color: var(--green-dark);
+}
+
+/* MAIN */
+.main {
+  margin-left: 240px;
+  margin-top: 56px;
+  padding: 3rem 2rem;
+  max-width: 800px;
+}
+
+/* COVER */
+.cover {
+  background: var(--green-deep);
+  border-radius: var(--radius);
+  padding: 4rem 3rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+.cover::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: rgba(34,197,94,0.08);
+}
+.cover-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+.cover h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: white;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+.cover-sub {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 2.5rem;
+  font-style: italic;
+}
+.cover-author {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+}
+.cover-author strong { color: rgba(255,255,255,0.85); }
+.start-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: background 0.2s, transform 0.15s;
+}
+.start-btn:hover { background: #16a34a; transform: translateY(-1px); }
+
+/* CHAPTER */
+.chapter {
+  display: none;
+  animation: fadeUp 0.4s ease;
+}
+.chapter.visible { display: block; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.chapter-header {
+  margin-bottom: 2rem;
+}
+.chapter-num {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+.chapter-header h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  color: var(--gray-900);
+  line-height: 1.2;
+  border-bottom: 3px solid var(--green);
+  padding-bottom: 0.75rem;
+}
+
+/* CONTENT */
+.content p { margin-bottom: 1.1rem; }
+.content h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  margin: 1.75rem 0 0.6rem;
+}
+.blockquote {
+  display: flex;
+  gap: 0;
+  margin: 1.75rem 0;
+}
+.bq-bar { width: 4px; background: var(--green); border-radius: 99px; flex-shrink: 0; }
+.bq-body { padding: 1rem 1.25rem; background: var(--green-pale); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; flex: 1; }
+.bq-text { font-style: italic; color: var(--green-dark); font-size: 1rem; margin-bottom: 0.35rem; }
+.bq-source { font-size: 12px; color: var(--gray-500); font-weight: 600; }
+
+.info-box {
+  background: var(--green-light);
+  border: 1px solid #86EFAC;
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+.info-box.danger { background: var(--red-soft); border-color: #FCA5A5; }
+.info-box-title { font-weight: 600; color: var(--green-dark); font-size: 13px; margin-bottom: 0.5rem; }
+.info-box.danger .info-box-title { color: var(--red-text); }
+.info-box ul { list-style: none; }
+.info-box ul li { font-size: 14px; color: var(--gray-700); padding: 3px 0; }
+.info-box ul li::before { content: '✓  '; color: var(--green); font-weight: 700; }
+.info-box.danger ul li::before { content: '✗  '; color: #DC2626; }
+.info-box.neutral ul li::before { content: '→  '; color: var(--gray-500); }
+
+/* INTERACTION ZONE */
+.interaction {
+  background: white;
+  border: 1.5px solid var(--green);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  margin: 2.5rem 0;
+  position: relative;
+}
+.interaction-badge {
+  position: absolute;
+  top: -12px; left: 20px;
+  background: var(--green);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 12px;
+  border-radius: 99px;
+}
+.interaction h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+.interaction-type {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+/* SCENARIO */
+.scenario-box {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  font-size: 14px;
+  color: #92400E;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+.scenario-box strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #B45309; margin-bottom: 4px; }
+
+/* MULTIPLE CHOICE */
+.choices { display: flex; flex-direction: column; gap: 8px; margin-bottom: 1rem; }
+.choice-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--gray-100);
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--gray-700);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.choice-btn:hover { border-color: var(--green); background: var(--green-pale); color: var(--green-dark); }
+.choice-btn.selected { border-color: var(--green); background: var(--green-light); color: var(--green-dark); font-weight: 500; }
+.choice-btn.correct { border-color: #16a34a; background: #DCFCE7; color: #14532D; }
+.choice-btn.incorrect { border-color: #DC2626; background: #FEE2E2; color: #7F1D1D; }
+.choice-letter {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--gray-300);
+  color: var(--gray-700);
+  font-size: 11px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.choice-btn.selected .choice-letter { background: var(--green); color: white; }
+
+/* OPEN TEXT */
+.open-textarea {
+  width: 100%;
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--gray-700);
+  resize: vertical;
+  min-height: 100px;
+  background: white;
+  margin-bottom: 12px;
+  transition: border-color 0.2s;
+  line-height: 1.6;
+}
+.open-textarea:focus { outline: none; border-color: var(--green); }
+
+/* ACTION BUTTONS */
+.action-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--green-dark);
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 99px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-primary:hover { background: var(--green-deep); transform: translateY(-1px); }
+.btn-primary:disabled { background: var(--gray-300); cursor: not-allowed; transform: none; }
+.btn-secondary {
+  background: white;
+  color: var(--gray-700);
+  border: 1.5px solid var(--gray-300);
+  padding: 9px 20px;
+  border-radius: 99px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-secondary:hover { border-color: var(--green); color: var(--green-dark); }
+
+/* AI FEEDBACK */
+.ai-feedback {
+  display: none;
+  margin-top: 1rem;
+  animation: fadeUp 0.3s ease;
+}
+.ai-feedback.visible { display: block; }
+.ai-feedback-inner {
+  background: white;
+  border: 1px solid var(--gray-300);
+  border-left: 4px solid var(--green);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 1rem 1.25rem;
+}
+.ai-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green-dark);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ai-label::before {
+  content: '';
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.ai-label.done::before { animation: none; background: var(--green); }
+.ai-text {
+  font-size: 14px;
+  color: var(--gray-700);
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 8px;
+}
+.score-green { background: var(--green-light); color: var(--green-dark); }
+.score-amber { background: #FEF3C7; color: #92400E; }
+.score-red { background: var(--red-soft); color: var(--red-text); }
+
+/* REFLECTION METER */
+.reflection-choices {
+  display: flex;
+  gap: 8px;
+  margin: 0.75rem 0 1rem;
+  flex-wrap: wrap;
+}
+.reflect-btn {
+  background: var(--gray-100);
+  border: 1.5px solid var(--gray-300);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: 13px;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.reflect-btn:hover { border-color: var(--green); color: var(--green-dark); }
+.reflect-btn.active { background: var(--green); border-color: var(--green); color: white; font-weight: 600; }
+
+/* CHAPTER NAV */
+.chapter-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--gray-300);
+}
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1.5px solid var(--gray-300);
+  background: white;
+  color: var(--gray-700);
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+.nav-btn:hover { border-color: var(--green); color: var(--green-dark); }
+.nav-btn.next { background: var(--green-dark); color: white; border-color: var(--green-dark); }
+.nav-btn.next:hover { background: var(--green-deep); }
+
+/* COMPLETION */
+.completion {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+.completion-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+.completion h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+.completion p { color: var(--gray-500); max-width: 420px; margin: 0 auto 2rem; }
+.completion-card {
+  background: var(--green-pale);
+  border: 1px solid #86EFAC;
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+.completion-card h4 { font-weight: 600; color: var(--green-dark); margin-bottom: 0.75rem; }
+.completion-card p { font-size: 14px; color: var(--gray-700); margin-bottom: 0; }
+
+/* LOADING */
+.loading-dots span {
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  margin: 0 2px;
+  animation: dot-bounce 1.2s infinite;
+}
+.loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+.loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes dot-bounce {
+  0%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-6px); }
+}
+
+/* TOOLTIP */
+.tip { font-size: 13px; color: var(--gray-500); margin-top: 6px; font-style: italic; }
+
+@media (max-width: 700px) {
+  .sidebar { display: none; }
+  .main { margin-left: 0; padding: 1.5rem 1rem; }
+  .cover { padding: 2.5rem 1.5rem; }
+}
+</style>
+</head>
+<body oncontextmenu="return false">
+
+<nav class="nav">
+  <div class="nav-brand">🧠 <span>Mente</span>&nbsp;Deportiva PR</div>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="chapter-counter" id="chapterCounter">Portada</div>
+</nav>
+
+<aside class="sidebar" id="sidebar">
+  <a class="sidebar-item active" data-ch="0" href="#">
+    <div class="sidebar-dot">✦</div> Portada
+  </a>
+  <a class="sidebar-item" data-ch="1" href="#">
+    <div class="sidebar-dot">1</div> Tu rol más importante
+  </a>
+  <a class="sidebar-item" data-ch="2" href="#">
+    <div class="sidebar-dot">2</div> Las preguntas correctas
+  </a>
+  <a class="sidebar-item" data-ch="3" href="#">
+    <div class="sidebar-dot">3</div> Apoyo en las prácticas
+  </a>
+  <a class="sidebar-item" data-ch="4" href="#">
+    <div class="sidebar-dot">4</div> Balance estudios y deporte
+  </a>
+  <a class="sidebar-item" data-ch="5" href="#">
+    <div class="sidebar-dot">5</div> Manejo del error
+  </a>
+  <a class="sidebar-item" data-ch="6" href="#">
+    <div class="sidebar-dot">6</div> Presión y expectativas
+  </a>
+  <a class="sidebar-item" data-ch="7" href="#">
+    <div class="sidebar-dot">7</div> Conversaciones difíciles
+  </a>
+  <a class="sidebar-item" data-ch="8" href="#">
+    <div class="sidebar-dot">8</div> Tu bienestar importa
+  </a>
+  <a class="sidebar-item" data-ch="9" href="#">
+    <div class="sidebar-dot">✓</div> Cierre
+  </a>
+</aside>
+
+<main class="main">
+
+<!-- COVER -->
+<div class="chapter visible" id="ch0">
+  <div class="cover">
+    <div class="cover-eyebrow">Mente Deportiva PR</div>
+    <h1>Guía para Padres</h1>
+    <div class="cover-sub">Cómo apoyar a tu atleta sin quitarle el amor al deporte</div>
+    <button class="start-btn" onclick="goToChapter(1)">Comenzar lectura →</button>
+    <div class="cover-author"><strong>Gilvian Díaz Arroyo</strong><br>Consultora en Rendimiento Mental Deportivo</div>
+  </div>
+  <div class="content">
+    <p>Esta guía está diseñada para leerse de manera activa. Al final de cada sección encontrarás <strong>momentos de reflexión</strong> donde podrás responder preguntas reales sobre tu rol como padre de atleta.</p>
+    <p>Tu respuesta será analizada para darte retroalimentación personalizada basada en principios del entrenamiento mental deportivo. No hay respuestas correctas o incorrectas — solo oportunidades de crecer.</p>
+    <div class="info-box" style="margin-top:1.5rem;">
+      <div class="info-box-title">Cómo funciona</div>
+      <ul>
+        <li>Lee cada capítulo a tu ritmo</li>
+        <li>Responde los escenarios y preguntas de reflexión</li>
+        <li>Recibe retroalimentación inmediata basada en psicología del deporte</li>
+        <li>Navega con el menú lateral o los botones al fondo de cada página</li>
+      </ul>
+    </div>
+  </div>
+  <div class="chapter-nav">
+    <span></span>
+    <button class="nav-btn next" onclick="goToChapter(1)">Capítulo 1 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 1 -->
+<div class="chapter" id="ch1">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 1</div>
+    <h2>Tu rol más importante no es ser su coach</h2>
+  </div>
+  <div class="content">
+    <p>Cuando tu hijo entra al terreno de juego, ya tiene un entrenador. Lo que todavía necesita — y siempre necesitará — es un padre o una madre. Esa distinción parece simple, pero en la práctica muchos padres sin querer cruzan esa línea.</p>
+    <p>El Dr. Patrick Cohn de Peak Performance Sports, con más de 30 años trabajando con atletas jóvenes, concluye consistentemente: los atletas con mejor rendimiento mental tienen padres que saben cómo apoyarlos sin presionarlos.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"Lo que más quieren escuchar los atletas jóvenes de sus padres después de un partido es: 'Disfruté verte jugar.'"</div>
+        <div class="bq-source">— Investigación de 30 años, I Love to Watch You Play</div>
+      </div>
+    </div>
+
+    <h3>¿Qué significa ser un padre de apoyo?</h3>
+    <p>No significa aplaudir todo ciegamente. Significa crear un ambiente donde tu atleta se sienta seguro de fallar, intentarlo y crecer. Según la Positive Coaching Alliance (PCA):</p>
+    <div class="info-box">
+      <div class="info-box-title">El padre de apoyo...</div>
+      <ul>
+        <li>Celebra el esfuerzo, no solo el resultado</li>
+        <li>Permite que el entrenador entrene, sin instrucciones desde las gradas</li>
+        <li>Ofrece amor incondicional, independiente del rendimiento</li>
+        <li>Escucha más de lo que habla después de una competencia</li>
+        <li>Reconoce a los compañeros del equipo, no solo a su propio hijo</li>
+      </ul>
+    </div>
+
+    <h3>La trampa del "yo solo quiero ayudar"</h3>
+    <p>Los padres que más presión ejercen involuntariamente no son solo los que gritan. Son los que en el carro de regreso analizan cada error durante 20 minutos, o comparan a su hijo con otro atleta del equipo. Aunque con buena intención, eso tiene un costo emocional real.</p>
+  </div>
+
+  <!-- INTERACTION 1A: Multiple Choice -->
+  <div class="interaction">
+    <div class="interaction-badge">🎯 Escenario de reflexión</div>
+    <h4>Tu hijo acaba de jugar un partido difícil. Quedaron segundos en el marcador. En el carro, ¿qué haces?</h4>
+    <div class="interaction-type">Selecciona la respuesta que más se parece a lo que harías tú.</div>
+    <div class="choices" id="c1a-choices">
+      <button class="choice-btn" onclick="selectChoice('c1a', 0, this)">
+        <div class="choice-letter">A</div>
+        Analizas en detalle qué salió mal y ofreces consejos técnicos para la próxima vez.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c1a', 1, this)">
+        <div class="choice-letter">B</div>
+        Dices "lo hiciste bien" aunque no lo creas, para no bajarte el ánimo.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c1a', 2, this)">
+        <div class="choice-letter">C</div>
+        Guardas silencio o pones música. Si él quiere hablar, estás presente.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c1a', 3, this)">
+        <div class="choice-letter">D</div>
+        Le dices "estos resultados no reflejan todo tu esfuerzo. Estoy orgulloso de ti."
+      </button>
+    </div>
+    <div class="action-row">
+      <button class="btn-primary" id="c1a-btn" onclick="submitChoice('c1a')" disabled>Ver retroalimentación</button>
+    </div>
+    <div class="ai-feedback" id="c1a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c1a-label">Analizando tu respuesta</div>
+        <div class="ai-text" id="c1a-text"><div class="loading-dots"><span></span><span></span><span></span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTION 1B: Open Reflection -->
+  <div class="interaction">
+    <div class="interaction-badge">💬 Reflexión personal</div>
+    <h4>Piensa en la última competencia de tu hijo/a. ¿Qué fue lo primero que le dijiste cuando se acercó a ti?</h4>
+    <div class="interaction-type">Escribe con honestidad — nadie más verá tu respuesta.</div>
+    <textarea class="open-textarea" id="c1b-text" placeholder="Escribe aquí lo que recuerdes..."></textarea>
+    <div class="tip">No hay respuesta perfecta. Este ejercicio es para ti.</div>
+    <div class="action-row">
+      <button class="btn-primary" onclick="submitOpen('c1b', `Soy padre/madre de un atleta joven. Acabo de leer sobre el rol del padre en el deporte. Esto fue lo primero que le dije a mi hijo/a después de su última competencia: [RESPUESTA]. Analízame con gentileza pero con honestidad, basado en principios de psicología del deporte (PCA, Peak Performance Sports). ¿Qué reflejó mi respuesta? ¿Qué comuniqué, y qué alternativa hubiera sido más efectiva? Responde en español, de forma cercana, en 4-6 oraciones.`)">Recibir retroalimentación</button>
+    </div>
+    <div class="ai-feedback" id="c1b-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c1b-label">Analizando tu respuesta</div>
+        <div class="ai-text" id="c1b-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(0)">← Portada</button>
+    <button class="nav-btn next" onclick="goToChapter(2)">Capítulo 2 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 2 -->
+<div class="chapter" id="ch2">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 2</div>
+    <h2>Las preguntas correctas</h2>
+  </div>
+  <div class="content">
+    <p>Una de las habilidades más poderosas que puede desarrollar un padre de atleta es saber hacer las preguntas correctas. Las preguntas correctas abren conversación y fortalecen la relación. Las incorrectas, aunque bien intencionadas, crean presión o cierre emocional.</p>
+
+    <h3>Antes de la competencia</h3>
+    <div class="info-box">
+      <div class="info-box-title">Di esto ✓</div>
+      <ul>
+        <li>"¿Cómo te sientes hoy?"</li>
+        <li>"Estoy aquí para verte. Disfrútalo."</li>
+        <li>"Confío en ti. Tú sabes lo que tienes que hacer."</li>
+      </ul>
+    </div>
+    <div class="info-box danger">
+      <div class="info-box-title">Evita esto ✗</div>
+      <ul>
+        <li>"Recuerda hacer lo que practicamos." (presión + instrucción)</li>
+        <li>"Tienes que ganar este." (expectativa de resultado)</li>
+        <li>"El entrenador debería ponerte desde el principio."</li>
+      </ul>
+    </div>
+
+    <h3>Después de la competencia</h3>
+    <p>Según la AASP, la clave es dar espacio antes de iniciar cualquier conversación. Tu atleta necesita tiempo para procesar sus emociones, sin importar si ganó o perdió.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"Dar 'good game' sin sinceridad puede generar más daño que silencio. Tu hijo sabe cuándo lo dices de verdad."</div>
+        <div class="bq-source">— AASP, Eight Tips for Communicating After the Game</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTION 2A: Classify the phrases -->
+  <div class="interaction">
+    <div class="interaction-badge">🧠 ¿Apoya o presiona?</div>
+    <h4>Evalúa estas frases. ¿Cuáles apoyan el desarrollo mental del atleta?</h4>
+    <div class="interaction-type">Selecciona todas las que consideras que son frases de apoyo genuino.</div>
+    <div class="choices" id="c2a-choices">
+      <button class="choice-btn" onclick="toggleMulti('c2a', 0, this)" data-correct="false">
+        <div class="choice-letter">A</div>
+        "¿Por qué no hiciste lo que habías practicado?"
+      </button>
+      <button class="choice-btn" onclick="toggleMulti('c2a', 1, this)" data-correct="true">
+        <div class="choice-letter">B</div>
+        "¿Qué fue lo que más disfrutaste hoy?"
+      </button>
+      <button class="choice-btn" onclick="toggleMulti('c2a', 2, this)" data-correct="false">
+        <div class="choice-letter">C</div>
+        "Jugaste bien, pero la próxima vez..."
+      </button>
+      <button class="choice-btn" onclick="toggleMulti('c2a', 3, this)" data-correct="true">
+        <div class="choice-letter">D</div>
+        "Disfruté verte ahí adentro. ¿Tienes hambre?"
+      </button>
+      <button class="choice-btn" onclick="toggleMulti('c2a', 4, this)" data-correct="true">
+        <div class="choice-letter">E</div>
+        "¿Cómo te sientes? Estoy aquí si quieres hablar."
+      </button>
+      <button class="choice-btn" onclick="toggleMulti('c2a', 5, this)" data-correct="false">
+        <div class="choice-letter">F</div>
+        "El árbitro estuvo horrible hoy, te perjudicó."
+      </button>
+    </div>
+    <div class="action-row">
+      <button class="btn-primary" id="c2a-btn" onclick="checkMulti('c2a', [1,3,4])">Ver resultado</button>
+    </div>
+    <div class="ai-feedback" id="c2a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label done" id="c2a-label">Resultado</div>
+        <div class="ai-text" id="c2a-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTION 2B: Open question -->
+  <div class="interaction">
+    <div class="interaction-badge">💬 Tu turno</div>
+    <h4>¿Qué pregunta le harías a tu hijo/a después de una competencia difícil?</h4>
+    <div class="interaction-type">Escribe la primera frase que le dirías. Luego recibe retroalimentación sobre su impacto.</div>
+    <textarea class="open-textarea" id="c2b-text" placeholder="Escribe tu frase aquí..."></textarea>
+    <div class="action-row">
+      <button class="btn-primary" onclick="submitOpen('c2b', `Soy padre/madre de un atleta joven. Esta es la frase o pregunta que le haría a mi hijo después de una competencia difícil: [RESPUESTA]. Desde la perspectiva de la psicología del deporte (AASP, Positive Coaching Alliance, Peak Performance Sports), ¿qué comunica esta frase? ¿Apoya o presiona? ¿Cómo la reformularías si fuera necesario? Responde en español, de forma cercana, en 4-5 oraciones.`)">Analizar mi frase</button>
+    </div>
+    <div class="ai-feedback" id="c2b-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c2b-label">Analizando tu frase</div>
+        <div class="ai-text" id="c2b-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(1)">← Capítulo 1</button>
+    <button class="nav-btn next" onclick="goToChapter(3)">Capítulo 3 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 3 -->
+<div class="chapter" id="ch3">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 3</div>
+    <h2>Cómo apoyar en las prácticas</h2>
+  </div>
+  <div class="content">
+    <p>Tu presencia en las prácticas debe ser de observación, no de participación. Cuando los padres intervienen — comentando decisiones del entrenador o dando instrucciones desde fuera — el atleta recibe mensajes contradictorios y siente que debe complacer a dos líderes al mismo tiempo.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"La autonomía en el entrenamiento es fundamental para el desarrollo de la motivación intrínseca en atletas jóvenes."</div>
+        <div class="bq-source">— Deci & Ryan, Teoría de la Autodeterminación</div>
+      </div>
+    </div>
+
+    <h3>El impacto de la mirada evaluadora</h3>
+    <p>Estudios documentan la "ansiedad de audiencia": el estrés del atleta aumenta significativamente cuando percibe que sus padres lo están evaluando, no simplemente observando. Esta ansiedad puede reducir la creatividad, aumentar el miedo al error y disminuir el disfrute del deporte.</p>
+
+    <div class="info-box">
+      <div class="info-box-title">Sí:</div>
+      <ul>
+        <li>Observar con curiosidad, no con evaluación</li>
+        <li>Respetar la autoridad del entrenador frente a tu hijo</li>
+        <li>Construir una relación positiva con el entrenador como aliado</li>
+      </ul>
+    </div>
+    <div class="info-box danger">
+      <div class="info-box-title">No:</div>
+      <ul>
+        <li>Gritar instrucciones mientras el entrenador dirige</li>
+        <li>Corregir a tu hijo frente al equipo</li>
+        <li>Expresar desacuerdo con el entrenador frente al atleta</li>
+        <li>Comparar a tu hijo con sus compañeros</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- INTERACTION 3A: Scenario -->
+  <div class="interaction">
+    <div class="interaction-badge">🎯 Escenario real</div>
+    <div class="scenario-box">
+      <strong>La situación:</strong>
+      Estás en la práctica. El entrenador pone a tu hijo a hacer un ejercicio que a tu juicio está mal ejecutado. Tu hijo te mira desde la cancha.
+    </div>
+    <h4>¿Qué haces?</h4>
+    <div class="choices" id="c3a-choices">
+      <button class="choice-btn" onclick="selectChoice('c3a', 0, this)">
+        <div class="choice-letter">A</div>
+        Le señalas discretamente lo que debe corregir con un gesto.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c3a', 1, this)">
+        <div class="choice-letter">B</div>
+        Le devuelves una mirada de aliento y dejas que el entrenador maneje la situación.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c3a', 2, this)">
+        <div class="choice-letter">C</div>
+        Te acercas al entrenador en ese momento para sugerirle algo.
+      </button>
+      <button class="choice-btn" onclick="selectChoice('c3a', 3, this)">
+        <div class="choice-letter">D</div>
+        Después de la práctica, hablas con el entrenador en privado sobre tu observación.
+      </button>
+    </div>
+    <div class="action-row">
+      <button class="btn-primary" id="c3a-btn" onclick="submitChoice('c3a')" disabled>Ver retroalimentación</button>
+    </div>
+    <div class="ai-feedback" id="c3a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c3a-label">Analizando tu respuesta</div>
+        <div class="ai-text" id="c3a-text"><div class="loading-dots"><span></span><span></span><span></span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(2)">← Capítulo 2</button>
+    <button class="nav-btn next" onclick="goToChapter(4)">Capítulo 4 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 4 -->
+<div class="chapter" id="ch4">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 4</div>
+    <h2>Balance entre estudios y deporte</h2>
+  </div>
+  <div class="content">
+    <p>Las habilidades del deporte — disciplina, trabajo bajo presión, resiliencia — son exactamente las que hacen mejor a un estudiante. Sin embargo, la jerarquía debe ser clara: los estudios son la base. El deporte es una herramienta poderosa de desarrollo.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"El 70% de los estudiantes-atletas señalan que el manejo del tiempo es la habilidad más crítica para su éxito en ambas áreas."</div>
+        <div class="bq-source">— NCAA Research, 2024</div>
+      </div>
+    </div>
+
+    <h3>Estrategias que funcionan</h3>
+    <div class="info-box neutral">
+      <div class="info-box-title">El calendario familiar:</div>
+      <ul>
+        <li>Prácticas, competencias, exámenes y proyectos en un solo lugar visible</li>
+        <li>Revisión familiar al inicio de cada semana</li>
+        <li>Identificar semanas de mayor carga y planificar con anticipación</li>
+      </ul>
+    </div>
+
+    <h3>Señales de alerta del desbalance</h3>
+    <p>Presta atención si tu atleta muestra: cambios de humor frecuentes, pérdida de interés en el deporte, caída sostenida en calificaciones, dificultad para dormir, o fatiga constante.</p>
+  </div>
+
+  <!-- INTERACTION 4A: Self-assessment scale -->
+  <div class="interaction">
+    <div class="interaction-badge">📊 Autoevaluación</div>
+    <h4>¿Cuánta presión siente tu hijo/a en relación con el balance estudios-deporte?</h4>
+    <div class="interaction-type">Selecciona la opción que mejor describe la situación actual.</div>
+    <div class="reflection-choices" id="c4a-opts">
+      <button class="reflect-btn" onclick="selectReflect('c4a', this, 'Muy manejable — tiene tiempo para todo y no parece estresado.')">Muy manejable</button>
+      <button class="reflect-btn" onclick="selectReflect('c4a', this, 'Hay algo de estrés pero lo maneja bien la mayoría de las veces.')">Algo de estrés</button>
+      <button class="reflect-btn" onclick="selectReflect('c4a', this, 'Hay tensión frecuente — a veces sacrifica sueño o calificaciones.')">Tensión frecuente</button>
+      <button class="reflect-btn" onclick="selectReflect('c4a', this, 'Está desbordado — el balance está roto y necesitamos un cambio.')">Desbordado</button>
+    </div>
+    <div class="action-row" style="margin-top:0.5rem;">
+      <button class="btn-primary" id="c4a-btn" onclick="submitReflect('c4a', `Soy padre/madre de un atleta joven. El nivel de balance estudios-deporte de mi hijo/a es: [RESPUESTA]. Basado en esto, dame 3-4 consejos prácticos y específicos para mejorar ese balance, desde la perspectiva de la psicología del deporte y el desarrollo del atleta joven. Menciona algo sobre manejo del tiempo, comunicación y recuperación. Responde en español, de forma directa y útil, sin ser condescendiente.`)" disabled>Recibir consejos personalizados</button>
+    </div>
+    <div class="ai-feedback" id="c4a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c4a-label">Generando consejos</div>
+        <div class="ai-text" id="c4a-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(3)">← Capítulo 3</button>
+    <button class="nav-btn next" onclick="goToChapter(5)">Capítulo 5 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 5 -->
+<div class="chapter" id="ch5">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 5</div>
+    <h2>Manejo del error</h2>
+  </div>
+  <div class="content">
+    <p>El error es parte del aprendizaje. La manera en que los padres reaccionan ante los errores de sus hijos tiene un impacto enorme en cómo el atleta desarrolla resiliencia o miedo al fracaso.</p>
+
+    <h3>La neurociencia detrás del error</h3>
+    <p>Cuando un atleta comete un error, su sistema nervioso ya está en alerta. En ese estado, una crítica — aunque sea constructiva — no se procesa como información útil. Se procesa como confirmación de amenaza, lo que aumenta la ansiedad y reduce la confianza.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"Error = información. No es el fin del mundo — es datos para mejorar."</div>
+        <div class="bq-source">— Principio de Mente Deportiva PR</div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <div class="info-box-title">Frases que construyen resiliencia:</div>
+      <ul>
+        <li>"Los errores son parte del proceso — todos los cometen."</li>
+        <li>"Me importa más cómo te levantas que cuántas veces caes."</li>
+        <li>"Hoy no salió como querías. Mañana practicamos de nuevo."</li>
+        <li>"Lo que vi hoy fue valentía — seguiste intentando."</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- INTERACTION 5A -->
+  <div class="interaction">
+    <div class="interaction-badge">🎯 Escenario real</div>
+    <div class="scenario-box">
+      <strong>La situación:</strong>
+      Tu hija falló un tiro libre decisivo en el último segundo. El equipo perdió. Ella llega llorando. Su primera reacción es decirte: "Fui horrible. Soy la peor del equipo."
+    </div>
+    <h4>¿Qué le dices en ese momento?</h4>
+    <div class="interaction-type">Escribe exactamente lo que le dirías — sin filtros.</div>
+    <textarea class="open-textarea" id="c5a-text" placeholder="Escribe tu respuesta aquí..."></textarea>
+    <div class="action-row">
+      <button class="btn-primary" onclick="submitOpen('c5a', `Soy padre/madre de una atleta joven que acaba de fallar un tiro decisivo y perdió el partido. Llegó a mí llorando y diciéndose que es la peor del equipo. Esto es lo que le dije: [RESPUESTA]. Desde la perspectiva de la psicología del deporte y el manejo del error (Peak Performance Sports, PCA), ¿qué impacto tuvo lo que dije? ¿Validé sus emociones? ¿Ayudé a construir resiliencia? ¿Qué habría sido ideal decir? Responde en español, con calidez, en 5-6 oraciones.`)">Analizar mi respuesta</button>
+    </div>
+    <div class="ai-feedback" id="c5a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c5a-label">Analizando tu respuesta</div>
+        <div class="ai-text" id="c5a-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(4)">← Capítulo 4</button>
+    <button class="nav-btn next" onclick="goToChapter(6)">Capítulo 6 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 6 -->
+<div class="chapter" id="ch6">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 6</div>
+    <h2>Presión, expectativas y amor al deporte</h2>
+  </div>
+  <div class="content">
+    <p>Una de las razones principales por las que los atletas jóvenes abandonan el deporte no es la falta de talento — es la presión. Y gran parte de esa presión viene, sin querer, de las personas que más los aman.</p>
+
+    <p>La motivación intrínseca — hacer el deporte porque lo amas — es el combustible más poderoso y duradero. Los atletas motivados intrínsecamente tienen mayor persistencia y mayor disfrute en la competencia.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"Tu trabajo no es hacer a tu hijo el mejor atleta del equipo. Tu trabajo es hacer que siga amando el deporte."</div>
+        <div class="bq-source">— Adaptado de la Positive Coaching Alliance</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTION 6A: Honest self-check -->
+  <div class="interaction">
+    <div class="interaction-badge">🔍 Chequeo honesto</div>
+    <h4>¿Cuánto de tu hijo/a reconoces en estas señales de alerta?</h4>
+    <div class="interaction-type">Selecciona todas las que aplican. Es un espacio seguro — nadie más verá esto.</div>
+    <div class="choices" id="c6a-choices" style="pointer-events:all;">
+      <button class="choice-btn" onclick="toggleMultiOpen('c6a', 0, this)"><div class="choice-letter">A</div>Parece aliviado/a cuando se cancela un entrenamiento</button>
+      <button class="choice-btn" onclick="toggleMultiOpen('c6a', 1, this)"><div class="choice-letter">B</div>Se disculpa conmigo después de un mal partido</button>
+      <button class="choice-btn" onclick="toggleMultiOpen('c6a', 2, this)"><div class="choice-letter">C</div>Las conversaciones de deporte suelen terminar en tensión</button>
+      <button class="choice-btn" onclick="toggleMultiOpen('c6a', 3, this)"><div class="choice-letter">D</div>Menciona que ya no disfruta el deporte tanto como antes</button>
+      <button class="choice-btn" onclick="toggleMultiOpen('c6a', 4, this)"><div class="choice-letter">E</div>Ninguna de estas aplica actualmente</button>
+    </div>
+    <div class="action-row" style="margin-top:0.75rem;">
+      <button class="btn-primary" id="c6a-btn" onclick="submitMultiOpen('c6a')" disabled>Recibir orientación</button>
+    </div>
+    <div class="ai-feedback" id="c6a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c6a-label">Analizando</div>
+        <div class="ai-text" id="c6a-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(5)">← Capítulo 5</button>
+    <button class="nav-btn next" onclick="goToChapter(7)">Capítulo 7 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 7 -->
+<div class="chapter" id="ch7">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 7</div>
+    <h2>Conversaciones difíciles</h2>
+  </div>
+  <div class="content">
+    <p>Hay momentos que requieren conversaciones especialmente delicadas: cuando quiere abandonar el deporte, cuando hay conflicto con el entrenador, o cuando está lesionado.</p>
+
+    <h3>"No quiero seguir jugando"</h3>
+    <p>Si tu hijo te dice que quiere dejar el deporte, tu primera reacción importa más que cualquier argumento. Si reaccionas con decepción o presión, cierras la conversación. Si reaccionas con curiosidad, la abres.</p>
+
+    <div class="info-box neutral">
+      <div class="info-box-title">Explora con preguntas:</div>
+      <ul>
+        <li>"¿Qué está pasando? Quiero entender."</li>
+        <li>"¿Es algo temporal o llevas tiempo sintiéndote así?"</li>
+        <li>"¿Extrañarías el deporte si lo dejaras?"</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- INTERACTION 7A -->
+  <div class="interaction">
+    <div class="interaction-badge">🎯 Escenario difícil</div>
+    <div class="scenario-box">
+      <strong>La situación:</strong>
+      Tu hijo llega a casa después de entrenamiento y te dice: "Papá/Mamá, creo que quiero dejar el deporte. Ya no lo disfruto como antes."
+    </div>
+    <h4>¿Cuál es tu primera reacción?</h4>
+    <div class="choices" id="c7a-choices">
+      <button class="choice-btn" onclick="selectChoice('c7a', 0, this)"><div class="choice-letter">A</div>"¿Cómo que quieres dejarlo? Todo el sacrificio que hemos hecho..."</button>
+      <button class="choice-btn" onclick="selectChoice('c7a', 1, this)"><div class="choice-letter">B</div>"Está bien, si no lo disfrutas, lo dejamos. Listo."</button>
+      <button class="choice-btn" onclick="selectChoice('c7a', 2, this)"><div class="choice-letter">C</div>"Cuéntame más. ¿Qué ha cambiado? Quiero entender."</button>
+      <button class="choice-btn" onclick="selectChoice('c7a', 3, this)"><div class="choice-letter">D</div>"Dale un poco más de tiempo — todos tenemos rachas difíciles."</button>
+    </div>
+    <div class="action-row">
+      <button class="btn-primary" id="c7a-btn" onclick="submitChoice('c7a')" disabled>Ver retroalimentación</button>
+    </div>
+    <div class="ai-feedback" id="c7a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c7a-label">Analizando tu respuesta</div>
+        <div class="ai-text" id="c7a-text"><div class="loading-dots"><span></span><span></span><span></span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(6)">← Capítulo 6</button>
+    <button class="nav-btn next" onclick="goToChapter(8)">Capítulo 8 →</button>
+  </div>
+</div>
+
+<!-- CHAPTER 8 -->
+<div class="chapter" id="ch8">
+  <div class="chapter-header">
+    <div class="chapter-num">Capítulo 8</div>
+    <h2>Tu bienestar también importa</h2>
+  </div>
+  <div class="content">
+    <p>Este capítulo es para ti. En toda esta conversación sobre cómo apoyar a tu atleta, es fácil olvidar que tú también eres humano, con emociones, expectativas y presiones propias.</p>
+
+    <h3>El padre también siente</h3>
+    <p>Ver a tu hijo competir activa emociones intensas. Esas emociones son completamente normales. El problema no es sentirlas — el problema es cuando se desbordan y afectan tu comportamiento en las gradas o tus conversaciones en casa.</p>
+
+    <div class="blockquote">
+      <div class="bq-bar"></div>
+      <div class="bq-body">
+        <div class="bq-text">"El padre que sabe regularse a sí mismo en las gradas está enseñando, con el ejemplo, la lección más poderosa de entrenamiento mental."</div>
+        <div class="bq-source">— Gilvian Díaz Arroyo, Mente Deportiva PR</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTION 8A: Open reflection -->
+  <div class="interaction">
+    <div class="interaction-badge">💬 Para ti</div>
+    <h4>Completa esta frase con honestidad:</h4>
+    <div class="scenario-box">
+      <strong>Tu turno:</strong>
+      "El momento en que más me cuesta mantener la calma como padre/madre de atleta es cuando..."
+    </div>
+    <textarea class="open-textarea" id="c8a-text" placeholder="Completa la frase aquí..."></textarea>
+    <div class="tip">Esta reflexión es para ti — no para juzgarte, sino para conocerte mejor como padre de atleta.</div>
+    <div class="action-row">
+      <button class="btn-primary" onclick="submitOpen('c8a', `Soy padre/madre de un atleta joven. Estoy trabajando mi rol como padre de atleta. El momento en que más me cuesta mantener la calma es cuando: [RESPUESTA]. Desde la perspectiva del entrenamiento mental deportivo, ¿qué me dice esto sobre mí? ¿Es algo normal? Dame 2-3 estrategias específicas y prácticas para manejar mejor esas situaciones. No me des un sermón — sé directo y útil. Responde en español, con calidez y sin juzgar, en 5-6 oraciones.`)">Recibir orientación</button>
+    </div>
+    <div class="ai-feedback" id="c8a-feedback">
+      <div class="ai-feedback-inner">
+        <div class="ai-label" id="c8a-label">Reflexionando contigo</div>
+        <div class="ai-text" id="c8a-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(7)">← Capítulo 7</button>
+    <button class="nav-btn next" onclick="goToChapter(9)">Cierre →</button>
+  </div>
+</div>
+
+<!-- COMPLETION -->
+<div class="chapter" id="ch9">
+  <div class="completion">
+    <div class="completion-icon">🏆</div>
+    <h2>¡Completaste la guía!</h2>
+    <p>Gracias por tomarte este tiempo para reflexionar sobre tu rol como padre de atleta. Eso por sí solo ya hace una diferencia.</p>
+    <div class="completion-card">
+      <h4>Lo que llevas contigo</h4>
+      <p>El padre de apoyo no es perfecto — es el que sigue aprendiendo. Cada capítulo que leíste, cada pregunta que respondiste, es un paso hacia una relación más sólida con tu atleta.</p>
+    </div>
+    <div class="completion-card" style="margin-top:1rem; background: #FFFBEB; border-color: #FDE68A;">
+      <h4>¿Quieres ir más lejos?</h4>
+      <p>Mente Deportiva PR ofrece talleres para padres, sesiones individuales con atletas y programas para equipos. Escríbenos: <strong>gilvian2@gmail.com</strong> | <strong>939.940.1393</strong></p>
+    </div>
+
+    <!-- FINAL INTERACTION -->
+    <div class="interaction" style="margin-top:2rem; text-align:left;">
+      <div class="interaction-badge">✨ Compromiso final</div>
+      <h4>Después de leer esta guía, ¿cuál es el cambio más importante que quieres hacer en tu rol como padre de atleta?</h4>
+      <div class="interaction-type">Escríbelo como un compromiso personal. Serás el primero en leerlo.</div>
+      <textarea class="open-textarea" id="c9a-text" placeholder="Mi compromiso es..."></textarea>
+      <div class="action-row">
+        <button class="btn-primary" onclick="submitOpen('c9a', `Soy padre/madre de un atleta joven y acabo de terminar una guía sobre cómo apoyar mejor a mi hijo en el deporte. Mi compromiso de cambio es: [RESPUESTA]. Por favor valida este compromiso desde la perspectiva del entrenamiento mental deportivo, dime si es específico y alcanzable, y sugiere una forma concreta de empezar hoy mismo. Responde en español, de forma motivadora y directa, en 4-5 oraciones.`)">Recibir validación de mi compromiso</button>
+      </div>
+      <div class="ai-feedback" id="c9a-feedback">
+        <div class="ai-feedback-inner">
+          <div class="ai-label" id="c9a-label">Validando tu compromiso</div>
+          <div class="ai-text" id="c9a-text"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="chapter-nav">
+    <button class="nav-btn" onclick="goToChapter(8)">← Capítulo 8</button>
+    <span style="font-size:13px;color:var(--gray-500);">@mentedeportivapr</span>
+  </div>
+</div>
+
+</main>
+
+<!-- LOGIN WALL -->
+<div id="loginWall" style="
+  position:fixed;inset:0;background:#0F4C25;
+  display:flex;align-items:center;justify-content:center;
+  z-index:9999;flex-direction:column;gap:0;
+">
+  <div style="
+    background:white;border-radius:16px;padding:2.5rem 2rem;
+    width:100%;max-width:380px;text-align:center;margin:1rem;
+  ">
+    <div style="font-size:2rem;margin-bottom:0.75rem;">🧠</div>
+    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#22C55E;margin-bottom:.5rem;">Mente Deportiva PR</div>
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;color:#111827;margin-bottom:.4rem;line-height:1.3;">Guía para Padres</h2>
+    <p style="font-size:13px;color:#6B7280;margin-bottom:1.5rem;line-height:1.6;">Ingresa tu clave de acceso para continuar.</p>
+    <input
+      type="password"
+      id="pwInput"
+      placeholder="Clave de acceso"
+      style="
+        width:100%;padding:11px 14px;border:1.5px solid #D1D5DB;
+        border-radius:8px;font-size:15px;margin-bottom:.75rem;
+        font-family:sans-serif;outline:none;text-align:center;
+        letter-spacing:.15em;
+      "
+      onkeydown="if(event.key==='Enter')checkPw()"
+    />
+    <div id="pwError" style="color:#DC2626;font-size:13px;margin-bottom:.75rem;display:none;">
+      Clave incorrecta. Verifica con Mente Deportiva PR.
+    </div>
+    <button
+      onclick="checkPw()"
+      style="
+        width:100%;background:#15803D;color:white;border:none;
+        padding:12px;border-radius:8px;font-size:15px;font-weight:600;
+        cursor:pointer;font-family:sans-serif;
+      "
+    >Acceder →</button>
+    <p style="font-size:12px;color:#9CA3AF;margin-top:1.25rem;">
+      ¿No tienes acceso? Escríbenos a<br>
+      <strong style="color:#15803D;">@mentedeportivapr</strong>
+    </p>
+  </div>
+</div>
+
+<script>
+const TOTAL = 9;
+let currentChapter = 0;
+const completed = new Set();
+const selectedChoices = {};
+const selectedMulti = {};
+
+function goToChapter(n) {
+  document.getElementById('ch' + currentChapter).classList.remove('visible');
+  document.getElementById('ch' + n).classList.add('visible');
+  currentChapter = n;
+  updateNav();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function updateNav() {
+  const pct = currentChapter === 0 ? 0 : Math.round((currentChapter / TOTAL) * 100);
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('chapterCounter').textContent =
+    currentChapter === 0 ? 'Portada' :
+    currentChapter === 9 ? 'Completado' :
+    'Cap. ' + currentChapter + ' de 8';
+  document.querySelectorAll('.sidebar-item').forEach(el => {
+    const ch = parseInt(el.dataset.ch);
+    el.classList.toggle('active', ch === currentChapter);
+    el.classList.toggle('done', completed.has(ch) && ch !== currentChapter);
+  });
+}
+
+document.querySelectorAll('.sidebar-item').forEach(el => {
+  el.addEventListener('click', e => {
+    e.preventDefault();
+    goToChapter(parseInt(el.dataset.ch));
+  });
+});
+
+function selectChoice(id, idx, btn) {
+  document.querySelectorAll('#' + id + '-choices .choice-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  selectedChoices[id] = idx;
+  const submitBtn = document.getElementById(id + '-btn');
+  if (submitBtn) submitBtn.disabled = false;
+}
+
+function toggleMulti(id, idx, btn) {
+  if (!selectedMulti[id]) selectedMulti[id] = new Set();
+  btn.classList.toggle('selected');
+  if (btn.classList.contains('selected')) selectedMulti[id].add(idx);
+  else selectedMulti[id].delete(idx);
+}
+
+function toggleMultiOpen(id, idx, btn) {
+  if (!selectedMulti[id]) selectedMulti[id] = new Set();
+  btn.classList.toggle('selected');
+  if (btn.classList.contains('selected')) selectedMulti[id].add(idx);
+  else selectedMulti[id].delete(idx);
+  const submitBtn = document.getElementById(id + '-btn');
+  if (submitBtn) submitBtn.disabled = selectedMulti[id].size === 0;
+}
+
+const CHOICE_CONTEXTS = {
+  'c1a': {
+    options: [
+      'Opción A: Analizar errores en el carro inmediatamente después del partido.',
+      'Opción B: Decir "lo hiciste bien" aunque no sea verdad para no bajar el ánimo.',
+      'Opción C: Guardar silencio o poner música; estar presente si el atleta quiere hablar.',
+      'Opción D: Decir que los resultados no reflejan el esfuerzo y expresar orgullo.'
+    ],
+    prompt: `Soy padre/madre de un atleta joven. Después de un partido difícil, elegí esta respuesta: [OPCION]. Desde la perspectiva de la psicología del deporte (Peak Performance Sports, AASP, Positive Coaching Alliance), explícame brevemente: ¿qué comunica esta reacción al atleta? ¿Es la más efectiva? Si no lo es, ¿cuál sería la mejor aproximación? Sé directo pero amable. Responde en español en 4-5 oraciones.`
+  },
+  'c3a': {
+    options: [
+      'Opción A: Le señalar discretamente al hijo desde fuera la corrección que debe hacer con un gesto.',
+      'Opción B: Devolver una mirada de aliento y dejar que el entrenador maneje la situación.',
+      'Opción C: Acercarse al entrenador en ese momento para sugerirle algo.',
+      'Opción D: Después de la práctica, hablar con el entrenador en privado sobre la observación.'
+    ],
+    prompt: `Soy padre/madre de un atleta joven. Durante una práctica, cuando el entrenador estaba trabajando con mi hijo/a, elegí esta acción: [OPCION]. Desde los principios del entrenamiento mental deportivo y la psicología del deporte, ¿qué impacto tiene esta decisión en la relación atleta-entrenador y en la autonomía del atleta? ¿Es la respuesta ideal? Responde en español, de forma directa, en 4-5 oraciones.`
+  },
+  'c7a': {
+    options: [
+      'Opción A: Reaccionar preguntando cómo puede querer dejarlo después de todo el sacrificio invertido.',
+      'Opción B: Aceptar de inmediato sin explorar más: "está bien, si no lo disfrutas, lo dejamos."',
+      'Opción C: Pedir que cuente más: "¿Qué ha cambiado? Quiero entender."',
+      'Opción D: Sugerir darle más tiempo porque todos tienen rachas difíciles.'
+    ],
+    prompt: `Soy padre/madre de un atleta joven que me acaba de decir que quiere dejar el deporte porque ya no lo disfruta. Mi primera reacción fue: [OPCION]. Desde la perspectiva de la psicología del deporte y el bienestar del atleta joven, ¿qué comunica esta respuesta? ¿Abre o cierra la conversación? ¿Qué hubiera sido lo más efectivo en ese momento? Responde en español, con calidez, en 5 oraciones.`
+  }
+};
+
+async function submitChoice(id) {
+  const idx = selectedChoices[id];
+  const ctx = CHOICE_CONTEXTS[id];
+  const option = ctx.options[idx];
+  const prompt = ctx.prompt.replace('[OPCION]', option);
+
+  const feedback = document.getElementById(id + '-feedback');
+  const label = document.getElementById(id + '-label');
+  const textEl = document.getElementById(id + '-text');
+  const btn = document.getElementById(id + '-btn');
+
+  feedback.classList.add('visible');
+  btn.disabled = true;
+  label.classList.remove('done');
+  label.textContent = 'Analizando tu respuesta';
+  textEl.innerHTML = '<div class="loading-dots"><span></span><span></span><span></span></div>';
+
+  completed.add(currentChapter);
+  updateNav();
+
+  const response = await callClaude(prompt);
+  textEl.textContent = response;
+  label.textContent = 'Retroalimentación';
+  label.classList.add('done');
+}
+
+async function submitOpen(id, promptTemplate) {
+  const textarea = document.getElementById(id + '-text');
+  const userText = textarea.value.trim();
+  if (!userText) { textarea.style.borderColor = '#DC2626'; setTimeout(() => textarea.style.borderColor = '', 1500); return; }
+  const prompt = promptTemplate.replace('[RESPUESTA]', userText);
+
+  const feedback = document.getElementById(id + '-feedback');
+  const label = document.getElementById(id + '-label');
+  const textEl = document.getElementById(id + '-text');
+
+  feedback.classList.add('visible');
+  label.classList.remove('done');
+  textEl.innerHTML = '<div class="loading-dots"><span></span><span></span><span></span></div>';
+
+  completed.add(currentChapter);
+  updateNav();
+
+  const response = await callClaude(prompt);
+  textEl.textContent = response;
+  label.textContent = 'Retroalimentación lista';
+  label.classList.add('done');
+}
+
+let c4aSelected = '';
+function selectReflect(id, btn, value) {
+  document.querySelectorAll('#' + id + '-opts .reflect-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  c4aSelected = value;
+  const submitBtn = document.getElementById(id + '-btn');
+  if (submitBtn) submitBtn.disabled = false;
+}
+
+async function submitReflect(id, promptTemplate) {
+  const prompt = promptTemplate.replace('[RESPUESTA]', c4aSelected);
+  const feedback = document.getElementById(id + '-feedback');
+  const label = document.getElementById(id + '-label');
+  const textEl = document.getElementById(id + '-text');
+  const btn = document.getElementById(id + '-btn');
+
+  feedback.classList.add('visible');
+  btn.disabled = true;
+  label.classList.remove('done');
+  textEl.innerHTML = '<div class="loading-dots"><span></span><span></span><span></span></div>';
+
+  completed.add(currentChapter);
+  updateNav();
+
+  const response = await callClaude(prompt);
+  textEl.textContent = response;
+  label.textContent = 'Consejos generados';
+  label.classList.add('done');
+}
+
+function checkMulti(id, correctArr) {
+  const selected = selectedMulti[id] || new Set();
+  const correctSet = new Set(correctArr);
+  let correct = 0, wrong = 0;
+
+  document.querySelectorAll('#' + id + '-choices .choice-btn').forEach((btn, i) => {
+    const isCorrect = btn.dataset.correct === 'true';
+    const isSelected = selected.has(i);
+    if (isSelected && isCorrect) { btn.classList.add('correct'); correct++; }
+    else if (isSelected && !isCorrect) { btn.classList.add('incorrect'); wrong++; }
+    else if (!isSelected && isCorrect) { btn.classList.add('correct'); }
+    btn.style.pointerEvents = 'none';
+  });
+
+  const total = correctArr.length;
+  const score = Math.max(0, correct - wrong);
+  const pct = Math.round((score / total) * 100);
+  const pill = pct >= 80 ? 'score-green' : pct >= 50 ? 'score-amber' : 'score-red';
+  const msg = pct >= 80
+    ? `¡Excelente! Identificaste ${correct} de ${total} frases de apoyo correctamente. Tienes muy buen ojo para distinguir el lenguaje que construye confianza.`
+    : pct >= 50
+    ? `Buena base. Identificaste ${correct} de ${total} frases de apoyo. Las opciones A, C y F son trampas comunes — parecen inofensivas, pero generan presión o desvían la atención del atleta.`
+    : `Hay oportunidad de profundizar. Las frases de apoyo genuino se enfocan en las emociones del atleta y evitan el análisis inmediato. Las opciones B, D y E son las más efectivas según expertos como la PCA y la AASP.`;
+
+  const feedback = document.getElementById(id + '-feedback');
+  const textEl = document.getElementById(id + '-text');
+  feedback.classList.add('visible');
+  textEl.innerHTML = `<span class="score-pill ${pill}">${pct}%</span> ${msg}`;
+  const label = document.getElementById(id + '-label');
+  label.classList.add('done');
+
+  document.getElementById(id + '-btn').disabled = true;
+  completed.add(currentChapter);
+  updateNav();
+}
+
+let c6aSelectedItems = [];
+async function submitMultiOpen(id) {
+  const selected = selectedMulti[id] || new Set();
+  const labels = [
+    'Parece aliviado cuando se cancela un entrenamiento',
+    'Se disculpa conmigo después de un mal partido',
+    'Las conversaciones de deporte terminan en tensión',
+    'Menciona que ya no disfruta el deporte',
+    'Ninguna de estas aplica'
+  ];
+  const selectedLabels = [...selected].map(i => labels[i]).join('; ');
+  const prompt = `Soy padre/madre de un atleta joven. Al evaluar las señales de alerta de presión excesiva en mi hijo/a, marqué lo siguiente: ${selectedLabels}. Desde la psicología del deporte, ¿qué me indica esto? ¿Es algo que deba atender urgentemente o es algo común? Dame 2-3 pasos concretos para empezar a trabajar en esto. Responde en español, con honestidad pero sin alarmar, en 5-6 oraciones.`;
+
+  const feedback = document.getElementById(id + '-feedback');
+  const label = document.getElementById(id + '-label');
+  const textEl = document.getElementById(id + '-text');
+  const btn = document.getElementById(id + '-btn');
+
+  feedback.classList.add('visible');
+  btn.disabled = true;
+  label.classList.remove('done');
+  textEl.innerHTML = '<div class="loading-dots"><span></span><span></span><span></span></div>';
+
+  completed.add(currentChapter);
+  updateNav();
+
+  const response = await callClaude(prompt);
+  textEl.textContent = response;
+  label.textContent = 'Orientación lista';
+  label.classList.add('done');
+}
+
+/* ── CONTRASEÑA ── */
+/* Para cambiar: modifica el valor dentro de checkPw() */
+function checkPw() {
+  const input = document.getElementById('pwInput');
+  const error = document.getElementById('pwError');
+  /* Hash simple — ofuscación básica */
+  const entered = input.value.trim().toLowerCase();
+  /* Contraseña: mentedeportiva2026  — cámbiala aquí cuando quieras */
+  const valid = ['mentedeportiva2026'];
+  if (valid.includes(entered)) {
+    document.getElementById('loginWall').style.display = 'none';
+    sessionStorage.setItem('mdp_auth', '1');
+    input.value = '';
+  } else {
+    error.style.display = 'block';
+    input.style.borderColor = '#DC2626';
+    setTimeout(() => { input.style.borderColor = '#D1D5DB'; }, 1500);
+  }
+}
+
+/* Verificar sesión al cargar */
+window.addEventListener('DOMContentLoaded', () => {
+  if (sessionStorage.getItem('mdp_auth') === '1') {
+    document.getElementById('loginWall').style.display = 'none';
+  }
+});
+
+/* ── BLOQUEO DE TECLAS ── */
+document.addEventListener('keydown', function(e) {
+  /* Bloquear F12, Ctrl+U, Ctrl+S, Ctrl+P, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+Shift+C */
+  if (e.key === 'F12') { e.preventDefault(); return false; }
+  if (e.ctrlKey && ['u','s','p','a'].includes(e.key.toLowerCase())) { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.shiftKey && ['i','j','c','k'].includes(e.key.toLowerCase())) { e.preventDefault(); return false; }
+  if (e.metaKey && ['s','p','u','a'].includes(e.key.toLowerCase())) { e.preventDefault(); return false; }
+  if (e.metaKey && e.shiftKey && ['i','j','c'].includes(e.key.toLowerCase())) { e.preventDefault(); return false; }
+});
+
+/* ── BLOQUEO DE DRAG & DROP ── */
+document.addEventListener('dragstart', e => e.preventDefault());
+
+async function callClaude(prompt) {
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: 'Eres Mente Deportiva PR, un asistente especializado en psicología del deporte para padres de atletas jóvenes. Tu voz es cálida, directa, educativa y nunca condescendiente. Usas principios respaldados por evidencia de la psicología del deporte. Siempre respondes en español.',
+        messages: [{ role: 'user', content: prompt }]
+      })
+    });
+    const data = await res.json();
+    return data.content?.[0]?.text || 'No se pudo generar una respuesta. Por favor intenta de nuevo.';
+  } catch (e) {
+    return 'Hubo un error al conectar con el servicio. Verifica tu conexión e intenta de nuevo.';
+  }
+}
+</script>
+</body>
+</html>
